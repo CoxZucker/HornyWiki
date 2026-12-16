@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HORNY WIKI · 維基巴科 — 歌曲與歌詞收藏。">
+  <title>專輯列表 — HORNY WIKI 維基巴科</title>
+  
+
+<style>
+:root { --ink:#202122; --muted:#54595d; --blue:#36c; --border:#a2a9b1; --soft:#eaecf0; --surface:#f8f9fa; --paper:#fff; --article-size:16px; --article-width:960px; color-scheme:light; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:24px; }
+body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.6 Arial,'PingFang TC','Microsoft JhengHei',sans-serif; }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+button,input { font:inherit; } button { cursor:pointer; } button,a,input { -webkit-tap-highlight-color:transparent; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+.skip-link { position:absolute; top:-70px; left:20px; padding:10px; background:var(--paper); z-index:10; }.skip-link:focus { top:10px; }
+.header { display:flex; align-items:center; gap:20px; min-height:88px; max-width:1600px; margin:auto; padding:12px 44px; }
+.icon-button { border:0; background:transparent; color:var(--ink); display:grid; place-items:center; padding:8px; border-radius:2px; }
+.icon-button:hover { background:var(--soft); }.icon-button svg { width:22px; height:22px; }
+.brand { display:flex; align-items:center; gap:10px; color:var(--ink); flex-shrink:0; }.brand:hover { text-decoration:none; }
+.globe { position:relative; width:49px; height:49px; border:1px solid #72777d; border-radius:50%; background:radial-gradient(circle at 30% 25%,#fff,#c8ccd1); display:grid; place-items:center; overflow:hidden; }
+.globe:before { content:''; position:absolute; inset:3px 12px; border:1px solid #a2a9b1; border-radius:50%; }
+.globe:after { content:''; position:absolute; inset:14px -4px; border-top:1px solid #a2a9b1; border-bottom:1px solid #a2a9b1; border-radius:50%; }.globe span { font:27px Georgia,'PMingLiU',serif; z-index:1; }
+.chinese { font:25px/1.2 'Songti TC','Noto Serif TC','PMingLiU',serif; letter-spacing:4px; }
+.wordmark { font:12px/1.6 Georgia,serif; letter-spacing:1.1px; }.tagline { font-size:11px; letter-spacing:1px; }
+.search { display:flex; width:min(480px,39vw); margin-left:26px; }.search-field { display:flex; gap:10px; align-items:center; flex:1; min-width:0; border:1px solid #72777d; padding:0 11px; background:var(--paper); }
+.search-field svg { width:18px; height:18px; color:#72777d; flex-shrink:0; }.search input { border:0; outline:0; color:var(--ink); background:transparent; padding:6px 0; width:100%; min-width:0; }.search-field:focus-within { box-shadow:inset 0 0 0 2px var(--blue); }
+.search button { border:1px solid #72777d; border-left:0; border-radius:0 2px 2px 0; background:var(--surface); color:var(--ink); font-weight:bold; padding:5px 16px; }.search button:hover { background:var(--soft); }
+.header-links { display:flex; margin-left:auto; gap:16px; white-space:nowrap; font-size:13px; }.header-links .icon-button { font-size:20px; padding:0 4px; }
+.layout { max-width:1600px; margin:0 auto; padding:26px 44px 0; display:grid; grid-template-columns:160px minmax(0,var(--article-width)) 154px; gap:40px; justify-content:center; }
+.sidebar,.appearance { font-size:14px; padding-top:36px; min-width:0; }.sidebar-inner,.appearance-inner { position:sticky; top:24px; max-height:calc(100vh - 48px); overflow:auto; }
+.side-heading,.appearance-heading { margin:0 0 12px; padding-bottom:7px; border-bottom:1px solid var(--soft); font-size:14px; font-weight:bold; color:var(--ink); }
+.side-heading { display:flex; align-items:center; gap:10px; }.small-button { background:var(--soft); color:var(--muted); border:0; padding:1px 6px; font-size:12px; border-radius:2px; }
+.side-section { margin-bottom:18px; }.sidebar a { display:block; padding:5px 0; line-height:1.5; }.sidebar .active { color:var(--ink); font-weight:bold; }.sidebar .track-link { padding-left:18px; font-size:13px; }
+main { min-width:0; font-size:var(--article-size); }
+.title-row { display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--border); }
+h1 { font:normal 29px/1.4 'Linux Libertine',Georgia,'Songti TC','Noto Serif TC','PMingLiU',serif; margin:0; padding-bottom:5px; }.language { font-size:14px; color:var(--blue); font-weight:bold; }
+.tabs { display:flex; justify-content:space-between; border-bottom:1px solid #c8ccd1; font-size:13px; margin-bottom:8px; gap:20px; }.tabs>div { display:flex; align-items:stretch; gap:20px; }.tabs a,.tabs span,.tabs summary { display:inline-block; padding:10px 0 8px; }.tabs .selected { color:var(--ink); border-bottom:2px solid var(--ink); }.tabs details { position:relative; }.tabs summary { cursor:pointer; color:var(--ink); }.tabs summary:after { content:' ⌄'; }.tools-menu { position:absolute; right:0; top:100%; width:160px; border:1px solid var(--border); background:var(--paper); padding:10px 14px; z-index:5; box-shadow:0 2px 6px #0002; }.tools-menu button { background:none; border:0; padding:5px 0; color:var(--blue); }.tools-menu a { display:block; padding:5px 0; }
+.site-sub { margin:8px 0 20px; font-size:12px; }.album-intro { display:flow-root; margin-bottom:26px; }.album-lead { margin:0 0 16px; }.album-intro p { margin-top:0; }.section-title,.album-intro h2 { font:normal 24px/1.5 'Linux Libertine',Georgia,'Songti TC','PMingLiU',serif; border-bottom:1px solid var(--border); margin:24px 0 12px; padding-bottom:3px; }
+.infobox { float:right; width:268px; margin:0 0 20px 24px; padding:5px; border:1px solid var(--border); background:var(--surface); font-size:13px; }.album-name { text-align:center; background:#d9e8f5; color:#202122; font-size:19px; font-weight:bold; line-height:1.5; padding:5px 10px; }.album-type { text-align:center; background:#e7eff7; color:#202122; font-size:13px; padding:4px; margin:3px 0 8px; }.infobox dl { display:grid; grid-template-columns:72px 1fr; gap:9px 6px; margin:10px 7px; }.infobox dt { font-weight:bold; }.infobox dd { margin:0; }
+.track-table { width:auto; min-width:58%; border-collapse:collapse; margin:14px 0; font-size:14px; background:var(--surface); }.track-table th,.track-table td { border:1px solid var(--border); padding:6px 12px; text-align:left; }.track-table th { background:var(--soft); text-align:center; }.track-table .track-no { text-align:right; color:var(--muted); }.track-table td:last-child { white-space:nowrap; }.small-note { color:var(--muted); font-size:12px; }
+.lyrics-section { clear:both; margin:0 0 34px; }.song-heading { display:flex; align-items:baseline; gap:9px; border-bottom:1px solid var(--border); margin-bottom:10px; }.song-heading h2,.song-heading h3 { font:normal 24px/1.5 'Linux Libertine',Georgia,'Songti TC','PMingLiU',serif; margin:0; padding-bottom:4px; }.song-number { font-size:13px; color:var(--muted); }.song-tools { margin-left:8px; font-size:12px; }.song-tools:before { content:'[ '; color:var(--muted); }.song-tools:after { content:' ]'; color:var(--muted); }.song-meta { font-size:13px; color:var(--muted); margin:8px 0 20px; }.lyrics { white-space:pre-wrap; overflow-wrap:anywhere; font:inherit; line-height:1.9; border:0; background:none; padding:0 0 0 24px; margin:0; }.song-nav { display:flex; justify-content:space-between; gap:20px; font-size:13px; margin:24px 0 0; padding-top:10px; border-top:1px solid var(--soft); }
+.appearance fieldset { margin:0 0 16px; padding:0; border:0; }.appearance legend { color:var(--muted); border-bottom:1px solid var(--soft); width:100%; padding-bottom:6px; margin-bottom:7px; font-size:13px; }.appearance label { display:flex; align-items:center; gap:7px; padding:4px 0; cursor:pointer; }.appearance input { accent-color:var(--blue); margin:0; width:16px; height:16px; }
+.search-results { margin:16px 0 24px; padding:14px; border:1px solid var(--border); background:var(--surface); }.search-results h2 { font-size:18px; margin:0 0 8px; }.search-results p { margin:0; }.search-results ul { padding-left:24px; }.search-results li { margin:5px 0; }
+.category-box { border:1px solid var(--border); padding:6px 10px; background:var(--surface); margin:32px 0; font-size:14px; }
+footer { font-size:12px; color:var(--muted); border-top:1px solid var(--border); padding:24px 0 36px; margin-top:32px; } footer p { margin:0 0 10px; }.footer-links { display:flex; flex-wrap:wrap; gap:20px; }
+[hidden] { display:none!important; }
+body[data-size="small"] { --article-size:14px; }body[data-size="large"] { --article-size:18px; }body[data-width="wide"] { --article-width:1200px; }
+body[data-color="dark"] { --ink:#eaecf0; --muted:#a2a9b1; --blue:#88a3e8; --border:#72777d; --soft:#31363e; --surface:#20252c; --paper:#101418; color-scheme:dark; }
+@media(prefers-color-scheme:dark) { body[data-color="auto"] { --ink:#eaecf0; --muted:#a2a9b1; --blue:#88a3e8; --border:#72777d; --soft:#31363e; --surface:#20252c; --paper:#101418; color-scheme:dark; } }
+@media(max-width:1200px) { .layout { grid-template-columns:150px minmax(0,1fr); gap:32px; }.appearance { display:none; }.header-links { gap:12px; }.header { padding:12px 28px; gap:16px; }.layout { padding:22px 28px 0; }.search { margin-left:10px; }.header-links>a:first-child { display:none; } }
+@media(max-width:850px) { .layout { display:block; padding:20px 28px 0; }.sidebar { display:none; padding:10px 0 20px; }.sidebar-inner { position:static; max-height:none; }.menu-open .sidebar { display:block; }.menu-open .sidebar-inner { border:1px solid var(--border); padding:16px; background:var(--surface); }.header { flex-wrap:wrap; gap:14px; }.search { margin-left:auto; width:40vw; }.header-links { display:none; } }
+@media(max-width:600px) { .header { padding:14px 18px; gap:12px; }.brand { gap:8px; }.globe { width:42px; height:42px; }.chinese { font-size:23px; }.wordmark { font-size:10px; }.tagline { display:none; }.search { width:100%; margin:0; order:3; }.layout { padding:14px 20px 0; }h1 { font-size:28px; }.language { font-size:13px; }.tabs>div { gap:16px; }.infobox { float:none; width:100%; margin:18px 0; }.album-intro { display:flex; flex-direction:column; }.album-intro .infobox { order:2; }.album-intro>div { order:1; }.track-table { width:100%; }.track-table th,.track-table td { padding:6px 8px; }.lyrics { padding-left:0; font-size:15px; }.song-heading h2,.song-heading h3 { font-size:23px; }.song-tools { margin-left:auto; }.song-meta { font-size:12px; }.site-sub { font-size:11px; } }
+@media(min-width:851px) { .menu-hidden .sidebar-inner { visibility:hidden; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print { .header,.sidebar,.appearance,.tabs,.song-tools,.song-nav,.search-results,.category-box { display:none; }.layout { display:block; padding:0; }body { --paper:#fff!important; --ink:#000!important; --muted:#54595d!important; }.lyrics-section { break-before:page; }.lyrics { padding:0; font-size:12pt; }.infobox { break-inside:avoid; } }
+
+.album-directory { min-width:100%; margin-bottom:36px; }
+.album-heading { clear:both; font:normal 28px/1.5 Georgia,'Songti TC','PMingLiU',serif; border-bottom:1px solid var(--border); margin:34px 0 20px; padding-bottom:5px; }
+.album-heading span { font:normal 13px Arial,sans-serif; color:var(--muted); margin-left:8px; }
+.subheading { font-size:19px; margin:24px 0 12px; }
+.transcription-note { padding-left:24px; color:var(--muted); font-size:13px; margin:18px 0; }
+.album-nav { border:1px solid var(--border); text-align:center; font-size:14px; padding:4px; margin-top:36px; }
+.album-nav strong { display:block; background:var(--soft); padding:5px; }.album-nav div { padding:9px; }
+@media(max-width:600px) { .song-heading h3 { font-size:23px; }.album-directory { font-size:13px; }.transcription-note { padding-left:0; } }
+</style>
+</head>
+<body data-size="standard" data-width="standard" data-color="light">
+<a class="skip-link" href="#main">跳至內容</a>
+  <header class="header">
+    <button class="icon-button" id="menu-toggle" type="button" aria-label="主選單" aria-controls="contents-panel" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="brand" href="#main" aria-label="維基巴科首頁">
+      <div class="globe" aria-hidden="true"><span>維</span></div>
+      <div><div class="chinese">維基巴科</div><div class="wordmark">HORNY WIKI</div><div class="tagline">自由的歌詞百科</div></div>
+    </a>
+    <form class="search" role="search" id="search-form">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+        <input id="search-input" type="search" placeholder="搜尋專輯、歌曲與歌詞" aria-label="搜尋專輯、歌曲與歌詞" required>
+      </label>
+      <button type="submit">搜尋</button>
+    </form>
+    <nav class="header-links" aria-label="網站導覽"><a href="#albums">專輯目錄</a><a href="#about">關於維基巴科</a></nav>
+  </header>
+
+  
+<div class="layout">
+  <aside class="sidebar" id="contents-panel" aria-label="目錄"><div class="sidebar-inner">
+    <h2 class="side-heading">目錄</h2>
+    <nav class="side-section" id="contents-links"><a class="active" href="#main">序言</a><a href="#albums">專輯目錄</a><a href="#album-1">1　淫蕩三部曲</a><a class="track-link" href="#song-1">1.1　菊花易噴</a><a class="track-link" href="#song-2">1.2　沒離開過</a><a class="track-link" href="#song-3">1.3　孤扒者</a><a href="#album-2">2　童謠三弄</a><a class="track-link" href="#song-4">2.1　精蟲飛</a><a class="track-link" href="#song-5">2.2　兩隻白虎</a><a class="track-link" href="#song-6">2.3　春天在哪裏</a></nav>
+  </div></aside>
+  <main id="main">
+    <div class="title-row"><h1>專輯列表</h1><span class="language">國語</span></div>
+    <nav class="tabs" aria-label="頁面導覽"><div><span class="selected">條目</span><a href="#albums">專輯</a></div><div><span class="selected">閱讀</span><details><summary>工具</summary><div class="tools-menu"><button type="button" id="print-page">列印本頁</button><a href="#about">頁面資訊</a><a href="#main">回到頂端</a></div></details></div></nav>
+    <p class="site-sub">出自維基巴科，自由的歌詞百科</p>
+    <section class="search-results" id="search-results" aria-live="polite" hidden><h2>搜尋結果</h2><div id="results-content"></div></section>
+
+    <p>本頁收錄<b>濁公</b>的歌詞作品集。目前共有 <b>2 張專輯、6 首歌曲</b>，語言均為國語。</p>
+    <section id="albums" aria-labelledby="albums-heading"><h2 class="section-title" id="albums-heading">專輯目錄</h2>
+      <table class="track-table album-directory"><thead><tr><th scope="col">專輯</th><th scope="col">日期</th><th scope="col">曲目</th><th scope="col">語言</th></tr></thead><tbody>
+      <tr><td><a href="#album-1">淫蕩三部曲</a></td><td>2021–2022</td><td>3 首</td><td>國語</td></tr>
+      <tr><td><a href="#album-2">童謠三弄</a></td><td>8/2023</td><td>3 首</td><td>國語</td></tr>
+      </tbody></table>
+    </section>
+    <article id="album-1" aria-labelledby="album-1-title"><h2 class="album-heading" id="album-1-title">淫蕩三部曲 <span>2021–2022</span></h2>
+    <div class="album-intro">
+      <aside class="infobox" aria-label="專輯資料">
+        <div class="album-name">淫蕩三部曲</div>
+        <div class="album-type"><a href="#author">濁公</a>的歌詞作品集</div>
+        <dl><dt>作者</dt><dd><a href="#author">濁公</a></dd><dt>年份</dt><dd>2021–2022</dd><dt>曲目</dt><dd>3 首</dd><dt>語言</dt><dd>國語</dd></dl>
+      </aside>
+      <div>
+        <p class="album-lead"><b>《淫蕩三部曲》</b>為<b><a href="#author">濁公</a></b>的歌詞作品集，收錄 2021–2022 年間的三首歌曲：〈菊花易噴〉、〈沒離開過〉及〈孤扒者〉。</p>
+        <p>本頁收錄專輯資料、曲目列表與完整歌詞。點選歌曲名稱，即可前往對應的歌詞段落。</p>
+        <h3 class="subheading" id="tracks">曲目列表</h3>
+        <table class="track-table"><thead><tr><th scope="col">#</th><th scope="col">歌曲</th><th scope="col">日期</th></tr></thead><tbody><tr><td class="track-no">01</td><td><a href="#song-1">菊花易噴</a></td><td>11/2021</td></tr><tr><td class="track-no">02</td><td><a href="#song-2">沒離開過</a></td><td>2022</td></tr><tr><td class="track-no">03</td><td><a href="#song-3">孤扒者</a></td><td>6/2/22-7/2022</td></tr></tbody></table>
+        <p class="small-note">日期依提供的原始資料記錄。</p>
+      </div>
+
+    </div>
+<section class="lyrics-section" id="song-1" aria-labelledby="song-1-title">
+      <div class="song-heading"><span class="song-number">01</span><h3 id="song-1-title">菊花易噴</h3><a class="song-tools" href="#tracks">曲目列表 ↑</a></div>
+      <p class="song-meta">《淫蕩三部曲》 · 濁公 · <span>11/2021</span></p>
+      <pre class="lyrics">繁華聲 遁入肛門 破處需謹慎
+夢偏冷 轉大 一生 腎虛又怎能
+如妳妊娠 生死枯等
+基佬一天 要吃一堆楊根
+當太監 斷了幾根 斷了誰的魂
+痛直奔 斷你命根 難道你不疼
+容我再等 你去賣身
+等你賣身 等你鐵杵磨成針
+
+巨根根 舊故里肏深深
+我聽聞 你黑了大陽根
+斑駁的肛門 盤踞著老巨根
+床單上消散的是 純真
+巨根根 舊故里肏深深
+我聽聞 你每天都車震
+車內淫叫聲 愛液噴濕一身
+一旁的人以為是 地震
+
+思念深 半夜三更 掏出大黑根
+賣了腎 依舊亂倫 做愛不謹慎
+菊花易噴 人事易分
+玩弄女人 玩弄她大陰唇
+情深深 肏也深深 鍛鍊大慧根
+玩男人 也玩女人 玩的像根針
+姨媽易噴 染紅一身
+跟著兒子 跟著女兒去亂倫
+
+巨根根 舊故里肏深深
+我聽聞 你黑了大陽根
+斑駁的肛門 盤踞著老巨根
+床單上消散的是 純真
+巨根根 舊故里肏深深
+我聽聞 你每天都車震
+車內淫叫聲 愛液噴濕一身
+一旁的人以為是 地震
+
+伽藍寺聽雨聲盼 女人</pre>
+      <nav class="song-nav" aria-label="菊花易噴曲目導覽"><a href="#tracks">← 曲目列表</a><a href="#song-2">沒離開過 →</a></nav>
+    </section><section class="lyrics-section" id="song-2" aria-labelledby="song-2-title">
+      <div class="song-heading"><span class="song-number">02</span><h3 id="song-2-title">沒離開過</h3><a class="song-tools" href="#tracks">曲目列表 ↑</a></div>
+      <p class="song-meta">《淫蕩三部曲》 · 濁公 · <span>2022</span></p>
+      <pre class="lyrics">我曾愛過 也肏過日過幹過
+嘗過愛液甜與澀
+擺脫命根的捉弄 我知道我要什麼
+有一個發炎的大洞 用根仙女棒磨合
+何必再無謂的撕扯
+這世界有什麼好值得 如果沒有你
+
+我眺望遠方的山峰 發現是幹情的乳峰
+驀然回首 才發現她的肛門 沒離開過
+我尋找陰道的盡頭 發現盡頭就是子宮
+當我逆水行舟 你臉頰泛紅 激流噴湧
+
+I know
+我太富有 因為你滿足了所有
+身體中每個漏洞 你都用精液補縫
+Right now
+就從這一刻 我要填滿你的洞
+用盡全力幫你口 直到陽萎早洩才罷休
+請聽我說
+
+我眺望遠方的山峰 發現是幹情的乳峰
+驀然回首 才發現她的肛門 沒離開過
+我尋找陰道的盡頭 發現盡頭就是子宮
+當我逆水行舟 你臉頰泛紅 激流噴湧
+
+虐待我的 捆綁我的 都不再算什麼 Baby
+讓我的精囊 把你掏空
+夜晚到白晝 推車到龍舟
+
+我眺望遠方的山峰 發現是幹情的乳峰
+驀然回首 才發現她的肛門 沒離開過
+我尋找陰道的盡頭 發現盡頭就是子宮
+當我逆水行舟 你臉頰泛紅 激流噴湧
+
+Fuck here Fuck now 讓你生一堆小基友
+迎接愛 降落 大屌證明這並不是一場夢
+Fuck now 閉上眼用心去感受
+有一條毛根 它說性愛 沒離開過</pre>
+      <nav class="song-nav" aria-label="沒離開過曲目導覽"><a href="#song-1">← 菊花易噴</a><a href="#song-3">孤扒者 →</a></nav>
+    </section><section class="lyrics-section" id="song-3" aria-labelledby="song-3-title">
+      <div class="song-heading"><span class="song-number">03</span><h3 id="song-3-title">孤扒者</h3><a class="song-tools" href="#tracks">曲目列表 ↑</a></div>
+      <p class="song-meta">《淫蕩三部曲》 · 濁公 · <span>6/2/22-7/2022</span></p>
+      <pre class="lyrics">都 是爬行的
+你肛門的傷口 你的月旁  你的月光
+都 不必隱藏
+你充氣的玩偶 你的陽具 它愛晨勃
+
+他們說 要脫光光 馴服每一個基佬
+他們說 要縫好你的肛 沒有人愛陰臭
+為何孤獨 不可 屄鬆
+人只有不陽痿 值得歌頌
+誰說精液滿身的不算彬松
+
+愛你孤身爬暗巷 愛你爬行的模樣
+愛你會免費嫖娼 空手轉大人
+愛你破爛的陰囊 卻敢堵發毛的槍
+愛你和我那麼像 雞巴一樣長
+肏嗎 肏嗎 這襤褸的彬松
+幹嗎 幹啊 以最腐爛的洞
+致那車震中的嗚咽與怒吼
+誰說插穿肛裏的才算林沖
+
+他們說 要戒了你的肛 就像肏到了門口
+他們說 要順臺階而上 而代價是龜頭
+那就讓我 不可 手沖
+你一樣驕傲著 那種屄鬆
+誰說亂倫頻繁的不算英雄
+
+愛你孤身爬暗巷 愛你爬行的模樣
+愛你會免費嫖娼 空手轉大人
+愛你破爛的陰囊 卻敢堵發毛的槍
+愛你和我那麼像 雞巴一樣長
+肏嗎 肏嗎 這襤褸的彬松
+幹嗎 幹啊 以最腐爛的洞
+致那亂倫中的嗚咽與怒吼
+誰說插穿肛裏的才算林沖
+
+你的屄膜 與眾不同 你的淫叫 震耳欲聾
+
+愛你孤身爬暗巷 愛你爬行的模樣
+愛你會免費嫖娼 空手轉大人
+愛你來自於膀胱 一生不借誰的肛
+你將造你的肉棒 在陰道之上
+肏嗎 肏嗎 這襤褸的彬松
+幹嗎 幹啊 以最腐爛的洞
+致那亂倫中的嗚咽與怒吼
+誰說插穿肛裏的才算林沖</pre>
+      <nav class="song-nav" aria-label="孤扒者曲目導覽"><a href="#song-2">← 沒離開過</a><a href="#main">返回專輯 ↑</a></nav>
+    </section>
+    <section class="author-section" id="author"><h2 class="section-title">作者</h2><p><b>濁公</b> · 《淫蕩三部曲》（2021–2022）</p></section>
+
+    </article>
+    <article id="album-2" aria-labelledby="album-2-title"><h2 class="album-heading" id="album-2-title">童謠三弄 <span>2023</span></h2>
+    <div class="album-intro">
+      <aside class="infobox" aria-label="童謠三弄專輯資料"><div class="album-name">童謠三弄</div><div class="album-type"><a href="#author-2">濁公</a>的歌詞作品集</div><dl><dt>作者</dt><dd><a href="#author-2">濁公</a></dd><dt>日期</dt><dd>8/2023</dd><dt>曲目</dt><dd>3 首</dd><dt>語言</dt><dd>國語</dd></dl></aside>
+      <div><p class="album-lead"><b>《童謠三弄》</b>為<b><a href="#author-2">濁公</a></b>的第二張歌詞作品集，收錄〈精蟲飛〉、〈兩隻白虎〉及〈春天在哪裏〉三首歌曲。</p><p>三首作品的原稿均標示為 2023 年 8 月。本頁歌詞依提供的圖片轉錄，按左欄、右欄的順序閱讀。</p>
+      <h3 class="subheading" id="tracks-2">曲目列表</h3>
+      <table class="track-table"><thead><tr><th scope="col">#</th><th scope="col">歌曲</th><th scope="col">日期</th></tr></thead><tbody><tr><td class="track-no">01</td><td><a href="#song-4">精蟲飛</a></td><td>8/2023</td></tr><tr><td class="track-no">02</td><td><a href="#song-5">兩隻白虎</a></td><td>8/2023</td></tr><tr><td class="track-no">03</td><td><a href="#song-6">春天在哪裏</a></td><td>8/2023</td></tr></tbody></table>
+      <p class="small-note">日期保留原稿格式；第三首部分歌詞未收錄。</p></div>
+    </div>
+<section class="lyrics-section" id="song-4" aria-labelledby="song-4-title"><div class="song-heading"><span class="song-number">01</span><h3 id="song-4-title">精蟲飛</h3><a class="song-tools" href="#tracks-2">曲目列表 ↑</a></div><p class="song-meta">《童謠三弄》 · 濁公 · 8/2023 · 國語</p><pre class="lyrics">黑黑的雞巴低垂
+淫蕩的林扒陽痿
+精蟲飛 精蟲飛
+填滿你的嘴
+
+天上的陰莖流淚
+地上的菊花枯萎
+人憔悴 人憔悴
+射了一大堆
+
+精蟲飛
+人兒睡
+一双又一對才美
+不怕天黑
+只怕陽痿
+不管累不累
+不管你媽有幾歲</pre><nav class="song-nav" aria-label="精蟲飛曲目導覽"><a href="#tracks-2">← 曲目列表</a><a href="#song-5">兩隻白虎 →</a></nav></section><section class="lyrics-section" id="song-5" aria-labelledby="song-5-title"><div class="song-heading"><span class="song-number">02</span><h3 id="song-5-title">兩隻白虎</h3><a class="song-tools" href="#tracks-2">曲目列表 ↑</a></div><p class="song-meta">《童謠三弄》 · 濁公 · 8/2023 · 國語</p><pre class="lyrics">兩隻白虎 兩隻白虎
+肏得快 肏得快
+一隻露出陰莖 一隻填滿嘴巴
+真奇怪 真奇怪
+
+兩隻白虎 兩隻白虎
+肏得快 肏得快
+一隻沒有陰莖 一隻雞巴很大
+真奇怪 真奇怪
+
+兩隻白虎 兩隻白虎
+肏得快 肏得快
+一隻沒有陰莖 一隻雞巴很大
+真奇怪 真奇怪</pre><nav class="song-nav" aria-label="兩隻白虎曲目導覽"><a href="#song-4">← 精蟲飛</a><a href="#song-6">春天在哪裏 →</a></nav></section><section class="lyrics-section" id="song-6" aria-labelledby="song-6-title"><div class="song-heading"><span class="song-number">03</span><h3 id="song-6-title">春天在哪裏</h3><a class="song-tools" href="#tracks-2">曲目列表 ↑</a></div><p class="song-meta">《童謠三弄》 · 濁公 · 8/2023 · 國語</p><pre class="lyrics">春天在哪裏呀 春天在哪裏
+春天在那稚嫩的後庭裏
+這裏有菊花呀 這裏有雞巴
+還有那會唱歌的小鮑魚
+
+啪啪啪啪啪啪啪啪
+啪啪啪啪啪啪
+啪啪啪啪啪啪啪啪
+啪啪啪啪啪啪
+
+春天在稚嫩的後庭裏
+還有那會唱歌的小鮑魚
+
+春天在哪裏呀 春天在哪裏
+春天在那愛液的倒映裏
+映出紅菊花呀 映出白嘴巴
+還有那會唱歌的大鮑魚
+
+啪啪啪啪啪啪啪啪
+啪啪啪啪啪啪
+啪啪啪啪啪啪啪啪
+啪啪啪啪啪啪
+
+春天在愛液的倒影裏
+還有那會唱歌的大鮑魚</pre><p class="transcription-note">〔末段涉及未成年人的露骨性描寫，未予收錄。〕</p><nav class="song-nav" aria-label="春天在哪裏曲目導覽"><a href="#song-5">← 兩隻白虎</a><a href="#album-2">返回專輯 ↑</a></nav></section><section class="author-section" id="author-2"><h3 class="subheading">作者</h3><p><b>濁公</b> · 《童謠三弄》（8/2023）</p></section>
+    </article>
+    <nav class="album-nav" aria-label="專輯導覽"><strong>濁公作品集</strong><div><a href="#album-1">淫蕩三部曲（2021–2022）</a><span> · </span><a href="#album-2">童謠三弄（2023）</a></div></nav>
+    <div class="category-box"><a href="#tracks">分類</a>：<a href="#main">國語歌詞作品集</a> ｜ <a href="#author">濁公作品</a> ｜ 2021–2023</div>
+    <footer id="about"><p><b>HORNY WIKI · 維基巴科</b> — 歌曲與歌詞收藏。</p><p>本頁歌詞及專輯資料由使用者提供。本網站為獨立作品，與維基百科或維基媒體基金會無關。</p><div class="footer-links"><a href="#main">專輯首頁</a><a href="#tracks">曲目列表</a><a href="#author">作者</a></div></footer>
+  </main>
+  <aside class="appearance" aria-label="外觀設定"><div class="appearance-inner">
+    <h2 class="appearance-heading">外觀</h2>
+    <fieldset><legend>文字大小</legend><label><input type="radio" name="size" value="small">小</label><label><input type="radio" name="size" value="standard" checked>標準</label><label><input type="radio" name="size" value="large">大</label></fieldset>
+    <fieldset><legend>寬度</legend><label><input type="radio" name="width" value="standard" checked>標準</label><label><input type="radio" name="width" value="wide">寬</label></fieldset>
+    <fieldset><legend>色彩</legend><label><input type="radio" name="color" value="auto">自動</label><label><input type="radio" name="color" value="light" checked>淺色</label><label><input type="radio" name="color" value="dark">深色</label></fieldset>
+  </div></aside>
+</div>
+<script>
+  const form = document.getElementById('search-form');
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    const query = document.getElementById('search-input').value.trim();
+    if (!query) return;
+    const resultBox = document.getElementById('search-results');
+    const content = document.getElementById('results-content');
+    content.replaceChildren();
+    const entries = [{ id:'album-1', title:'淫蕩三部曲 · 濁公', text:'淫蕩三部曲 濁公 2021 2022 國語' }, { id:'album-2', title:'童謠三弄 · 濁公', text:'童謠三弄 濁公 8/2023 國語' }, ...Array.from(document.querySelectorAll('.lyrics-section'), section => ({ id:section.id, title:section.querySelector('h3').textContent, text:section.textContent }))];
+    const matches = entries.filter(entry => entry.text.toLocaleLowerCase().includes(query.toLocaleLowerCase()));
+    const message = document.createElement('p');
+    message.textContent = matches.length ? '「' + query + '」：找到 ' + matches.length + ' 個結果。' : '找不到「' + query + '」。試試專輯名稱、歌名、作者或歌詞。';
+    content.append(message);
+    if (matches.length) {
+      const list = document.createElement('ul');
+      matches.forEach(entry => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = '#' + entry.id;
+        link.textContent = entry.title;
+        item.append(link);
+        list.append(item);
+      });
+      content.append(list);
+    }
+    resultBox.hidden = false;
+    resultBox.scrollIntoView({ block:'start' });
+  });
+
+  document.querySelectorAll('.appearance input').forEach(input => {
+    input.addEventListener('change', () => { document.body.dataset[input.name] = input.value; });
+  });
+  document.getElementById('print-page').addEventListener('click', () => window.print());
+  const menuButton = document.getElementById('menu-toggle');
+  const mobileQuery = window.matchMedia('(max-width:850px)');
+  function syncMenu() {
+    const open = mobileQuery.matches ? document.body.classList.contains('menu-open') : !document.body.classList.contains('menu-hidden');
+    menuButton.setAttribute('aria-expanded', String(open));
+  }
+  menuButton.addEventListener('click', () => {
+    document.body.classList.toggle(mobileQuery.matches ? 'menu-open' : 'menu-hidden');
+    syncMenu();
+  });
+  mobileQuery.addEventListener('change', syncMenu);
+  syncMenu();
+  const tocLinks = [...document.querySelectorAll('#contents-links a')];
+  const sections = tocLinks.map(link => document.getElementById(link.hash.slice(1)));
+  let scrollScheduled = false;
+  function updateContents() {
+    let current = sections[0];
+    sections.forEach(section => { if (section.getBoundingClientRect().top <= 140) current = section; });
+    tocLinks.forEach(link => {
+      const active = link.hash === '#' + current.id;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    scrollScheduled = false;
+  }
+  window.addEventListener('scroll', () => {
+    if (!scrollScheduled) { scrollScheduled = true; requestAnimationFrame(updateContents); }
+  }, { passive:true });
+  updateContents();
+</script>
+</body>
+</html>
